@@ -1,0 +1,1 @@
+# Crypto_Decision_v38_scalp
